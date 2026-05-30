@@ -1,0 +1,40 @@
+# === pages-starter-kit · 紀律：repo 只放文字，二進位走雲端 ===
+# 網站 repo 內只放程式碼 + 文字 + 設定（html / css / js / md）。
+# 大檔（圖片、PDF、影音、字型）一律放雲端硬碟，網頁只引用「直連連結」。
+# 為什麼：git 不適合大檔；圖片影音放進去會讓 repo 越來越肥、難維護。
+
+# 系統 / 工具雜檔
+.DS_Store
+node_modules/
+*.log
+.env
+
+# 服務帳號金鑰（Tier 2 自動化才會用到；金鑰絕對不進 git）
+*-sa.json
+service-account*.json
+
+# === 二進位 / 大檔（新檔不入 git，全走雲端）===
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.svg
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.zip
+*.tar
+*.tar.gz
+*.psd
+*.ai
+*.sketch
+*.fig
+# 字型
+*.otf
+*.ttf
+*.woff
+*.woff2

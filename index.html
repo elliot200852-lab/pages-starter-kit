@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>個人網頁設定 Pages 懶人包</title>
+<meta name="description" content="一份交給 AI 執行的教學腳本：下載、丟給你的 AI，它會一步步帶你把自己的網站架到 GitHub Pages 上。不需要會寫程式。">
+<style>
+  :root{
+    --bg:#fbfaf7; --card:#ffffff; --ink:#2b2b2b; --muted:#6b6b6b;
+    --line:#e7e3da; --accent:#3a6b5c; --accent-soft:#eaf2ee; --code:#f4f2ec;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Segoe UI",sans-serif;
+    line-height:1.75; font-size:17px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 20px}
+  header{text-align:center; padding:64px 20px 40px}
+  header h1{font-size:2rem; margin:0 0 12px; letter-spacing:.5px}
+  header p{color:var(--muted); margin:0 auto; max-width:560px}
+  .btn-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:28px}
+  .btn{
+    display:inline-block; padding:13px 22px; border-radius:999px; text-decoration:none;
+    font-weight:600; font-size:1rem; border:1.5px solid var(--accent); cursor:pointer;
+  }
+  .btn.primary{background:var(--accent); color:#fff}
+  .btn.ghost{background:transparent; color:var(--accent)}
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:28px 28px 20px; margin:22px 0;
+  }
+  h2{font-size:1.35rem; margin:0 0 6px; color:var(--accent)}
+  h2 .num{
+    display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%;
+    background:var(--accent-soft); color:var(--accent); font-size:.95rem; margin-right:10px; vertical-align:middle;
+  }
+  h3{font-size:1.05rem; margin:22px 0 6px}
+  ol,ul{padding-left:22px} li{margin:6px 0}
+  .lead{color:var(--muted)}
+  /* copyable code block */
+  .copy{position:relative; margin:14px 0}
+  .copy pre{
+    background:var(--code); border:1px solid var(--line); border-radius:10px;
+    padding:14px 52px 14px 16px; margin:0; overflow:auto;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.92rem; line-height:1.6;
+    white-space:pre-wrap; word-break:break-word;
+  }
+  .copy button{
+    position:absolute; top:8px; right:8px; border:1px solid var(--line); background:#fff;
+    border-radius:8px; padding:5px 10px; font-size:.8rem; cursor:pointer; color:var(--muted);
+  }
+  .copy button:hover{border-color:var(--accent); color:var(--accent)}
+  .copy button.done{background:var(--accent); color:#fff; border-color:var(--accent)}
+  .note{background:var(--accent-soft); border-radius:10px; padding:12px 16px; margin:14px 0; font-size:.95rem}
+  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:.95rem}
+  th,td{border:1px solid var(--line); padding:9px 12px; text-align:left; vertical-align:top}
+  th{background:var(--code)}
+  .pill{display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:2px 12px; font-size:.85rem; font-weight:600; margin-bottom:8px}
+  footer{text-align:center; color:var(--muted); font-size:.88rem; padding:30px 20px 60px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>個人網頁設定 Pages 懶人包</h1>
+    <p>一份<strong>交給 AI 執行</strong>的教學腳本。下載它、丟給你的 AI，它就會一步一步帶你，把屬於你自己的網站架到 GitHub 上。<br><span class="lead">不需要會寫程式。</span></p>
+    <div class="btn-row">
+      <a class="btn primary" href="https://elliot200852-lab.github.io/pages-starter-kit/個人網頁設定pages懶人包.md" download="個人網頁設定pages懶人包.md">⬇️ 下載懶人包 (.md)</a>
+      <a class="btn ghost" href="#how">怎麼用？</a>
+    </div>
+  </header>
+
+  <section id="how">
+    <span class="pill">3 步驟</span>
+    <h2>怎麼用</h2>
+    <ol>
+      <li><strong>下載</strong>上面的 <code>.md</code> 懶人包。</li>
+      <li>打開你的 AI 助手（Antigravity、Claude、ChatGPT…任何能對話的 AI），把整份檔<strong>貼上或上傳</strong>。</li>
+      <li>下這句開場指令（按右邊複製）：</li>
+    </ol>
+    <div class="copy">
+      <pre data-copy>照這份檔，一步一步帶我做。開始前先問我手邊有什麼。</pre>
+      <button type="button">複製</button>
+    </div>
+    <p class="lead">接下來 AI 會問你問題、給你選項、幫你動手。你只要回答與確認。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">1</span>它會帶你做什麼</h2>
+    <ul>
+      <li>在 GitHub 擁有<strong>你自己的</strong> Pages：建帳號 → 建 repo → 開 Pages → 第一頁上線。</li>
+      <li>怎麼把需求<strong>餵給 AI</strong>，讓 AI 幫你產生內容。</li>
+      <li>部署：先用 <strong>Tier 1 輕量</strong>（圖片走雲端、文字進 repo、存檔即上線），之後可升級 <strong>Tier 2 自動化</strong>。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>三個 checkpoint（AI 會這樣帶你）</h2>
+    <h3>Checkpoint A — 先盤點你手邊有什麼</h3>
+    <p>AI 會先問：有沒有 GitHub 帳號？想用網頁點按還是終端機？有沒有雲端硬碟？想做哪種網站？要主站還是專案站？</p>
+    <h3>Checkpoint B — 依你的意向給選項</h3>
+    <p>根據你的回答，AI 會把選擇權交回給你（純網頁 vs 終端機、Tier 1 vs Tier 2、單頁 vs 多頁），每個都附「為什麼選它」。</p>
+    <h3>Checkpoint C — 你提修改，AI 照做</h3>
+    <p>每做完一段，AI 摘要結果並問你要改什麼，照你的意思改到滿意為止。<strong>你是腦，AI 是手。</strong></p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>好用的 AI 指令範本</h2>
+    <p class="lead">把任務講清楚就好。卡住時直接複製下面這幾句：</p>
+    <div class="copy"><pre data-copy>幫我建一個叫 ___ 的 GitHub repo 並開啟 Pages。</pre><button type="button">複製</button></div>
+    <div class="copy"><pre data-copy>把這張圖換成我雲端的這個連結：___</pre><button type="button">複製</button></div>
+    <div class="copy"><pre data-copy>幫我把首頁大標題改成「___」，主色調改成 ___。</pre><button type="button">複製</button></div>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>一個原則：二進位不進 repo</h2>
+    <p>網站 repo 只放文字（html / css / js / md）。圖片、PDF、影音、字型一律走雲端硬碟，網頁只引用連結——這樣 repo 才輕、才好維護。把下面這份 <code>.gitignore</code> 放進 repo 根目錄即可：</p>
+    <div class="copy">
+      <pre data-copy># 只放文字（html / css / js / md）；圖片、PDF、影音、字型走雲端，不進 git
+.DS_Store
+node_modules/
+*.log
+.env
+*-sa.json
+service-account*.json
+
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.svg
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.zip
+*.tar
+*.tar.gz
+*.psd
+*.ai
+*.sketch
+*.fig
+*.otf
+*.ttf
+*.woff
+*.woff2</pre>
+      <button type="button">複製</button>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>名詞小辭典</h2>
+    <table>
+      <tr><th>名詞</th><th>白話意思</th></tr>
+      <tr><td>repo（倉庫）</td><td>放你網站檔案的資料夾。</td></tr>
+      <tr><td>commit</td><td>把這次的修改「存一個檔點」。</td></tr>
+      <tr><td>push</td><td>把本機的修改上傳到 GitHub。</td></tr>
+      <tr><td>GitHub Pages</td><td>GitHub 免費把你的 repo 變成可瀏覽網站的服務。</td></tr>
+      <tr><td>服務帳號</td><td>給程式自動登入用的「機器人帳號」（Tier 2 才用到）。</td></tr>
+    </table>
+  </section>
+
+  <footer>
+    可自由分享。內容不綁定任何特定組織或帳號，任何人都能用自己的 GitHub 照著做。
+  </footer>
+
+</div>
+
+<script>
+  document.querySelectorAll('.copy').forEach(function(box){
+    var pre = box.querySelector('[data-copy]');
+    var btn = box.querySelector('button');
+    if(!pre || !btn) return;
+    btn.addEventListener('click', function(){
+      var text = pre.innerText;
+      function ok(){ btn.textContent='已複製 ✓'; btn.classList.add('done'); setTimeout(function(){ btn.textContent='複製'; btn.classList.remove('done'); }, 1600); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(ok).catch(function(){ fallback(text, ok); });
+      } else { fallback(text, ok); }
+    });
+  });
+  function fallback(text, ok){
+    var ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); ok(); }catch(e){}
+    document.body.removeChild(ta);
+  }
+</script>
+</body>
+</html>
